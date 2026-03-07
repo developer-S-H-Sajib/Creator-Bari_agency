@@ -8,13 +8,15 @@ import Process from "@/components/Process";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import { useScrollAnimation } from "@/components/useScrollAnimation";
+import { useTheme } from "@/hooks/useTheme";
 
 const Index = () => {
   useScrollAnimation();
+  const { dark, toggle } = useTheme();
 
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <Navbar />
+      <Navbar dark={dark} onToggleTheme={toggle} />
       <Hero />
       <Services />
       <Portfolio />
