@@ -26,12 +26,12 @@ const services = [
 const Services = () => (
   <section id="services" className="py-24 lg:py-32">
     <div className="container mx-auto px-6">
-      <div className="text-center mb-16 section-fade-in">
+      <div className="text-center mb-16 scroll-reveal">
         <p className="text-primary font-heading font-semibold text-sm uppercase tracking-widest mb-3">What We Do</p>
         <h2 className="font-heading text-4xl lg:text-5xl font-bold">Our Services</h2>
       </div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 section-fade-in">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 stagger-children">
         {services.map((s) => (
           <div
             key={s.title}

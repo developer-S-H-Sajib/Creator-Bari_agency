@@ -19,12 +19,12 @@ const Portfolio = () => {
   return (
     <section id="portfolio" className="py-24 lg:py-32 bg-secondary/30">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-12 section-fade-in">
+        <div className="text-center mb-12 scroll-reveal">
           <p className="text-primary font-heading font-semibold text-sm uppercase tracking-widest mb-3">Our Work</p>
           <h2 className="font-heading text-4xl lg:text-5xl font-bold">Portfolio</h2>
         </div>
 
-        <div className="flex justify-center gap-3 mb-12 section-fade-in flex-wrap">
+        <div className="flex justify-center gap-3 mb-12 scroll-reveal flex-wrap">
           {categories.map((c) => (
             <button
               key={c}
@@ -40,11 +40,11 @@ const Portfolio = () => {
           ))}
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 section-fade-in">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 stagger-children">
           {filtered.map((item) => (
             <div
               key={item.title}
-              className="group relative aspect-[4/3] rounded-xl overflow-hidden glass cursor-pointer"
+              className="group relative aspect-[4/3] rounded-xl overflow-hidden glass cursor-pointer scroll-reveal-scale"
             >
               <div className={`absolute inset-0 bg-gradient-to-br ${item.color}`} />
               <div className="absolute inset-0 flex items-center justify-center">

@@ -3,9 +3,9 @@ import { Sparkles, Target, Users } from "lucide-react";
 const About = () => (
   <section id="about" className="py-24 lg:py-32">
     <div className="container mx-auto px-6">
-      <div className="grid lg:grid-cols-2 gap-16 items-center section-fade-in">
+      <div className="grid lg:grid-cols-2 gap-16 items-center">
         {/* Left — Text */}
-        <div>
+        <div className="scroll-reveal-left">
           <p className="text-primary font-heading font-semibold text-sm uppercase tracking-widest mb-3">About Us</p>
           <h2 className="font-heading text-4xl lg:text-5xl font-bold mb-6">
             We Help Creators <span className="text-gradient">Stand Out</span>
@@ -22,7 +22,7 @@ const About = () => (
         </div>
 
         {/* Right — Highlights */}
-        <div className="grid gap-6">
+        <div className="grid gap-6 stagger-children">
           {[
             { icon: Sparkles, title: "Creative Excellence", desc: "Every project is crafted with attention to detail and a passion for design." },
             { icon: Target, title: "Results-Driven", desc: "We focus on designs that convert viewers into loyal followers and customers." },
