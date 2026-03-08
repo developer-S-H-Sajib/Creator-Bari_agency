@@ -63,7 +63,7 @@ const Contact = () => {
               </p>
               <div className="flex flex-col gap-3">
                 <a
-                  href="https://m.me/"
+                  href="https://m.me/61587570915862"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 glass rounded-lg px-5 py-3 hover:border-primary/40 transition-all"
@@ -72,7 +72,7 @@ const Contact = () => {
                   <span className="font-medium">Messenger</span>
                 </a>
                 <a
-                  href="https://wa.me/"
+                  href="https://wa.me/8801779754224"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 glass rounded-lg px-5 py-3 hover:border-primary/40 transition-all"
