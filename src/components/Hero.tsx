@@ -82,7 +82,7 @@ const Hero = () => (
       <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-3xl mx-auto hero-fade-in" style={{ animationDelay: "0.9s" }}>
         <StatItem target={500} suffix="+" label="Projects Done" />
         <StatItem target={200} suffix="+" label="Happy Clients" />
-        <StatItem target={49} suffix="★" label="Avg Rating" />
+        <StatItem target={4.9} suffix="★" label="Avg Rating" decimals={1} />
         <StatItem target={24} suffix="h" label="Fast Delivery" />
       </div>
     </div>
