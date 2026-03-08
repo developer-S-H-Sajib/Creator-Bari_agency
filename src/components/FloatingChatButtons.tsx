@@ -19,7 +19,7 @@ const FloatingChatButtons = () => {
         className="flex items-center justify-center w-14 h-14 rounded-full hover:scale-110 transition-transform animate-bounce-soft"
         aria-label="Chat on Messenger"
       >
-        <img src={messengerIcon} alt="Messenger" className="w-10 h-10" />
+        <img src={messengerIcon} alt="Messenger" className="w-10 h-10 translate-y-1" />
       </a>
       <a
         href="https://wa.me/8801779754224"
