@@ -7,6 +7,7 @@ import WhyChooseUs from "@/components/WhyChooseUs";
 import Process from "@/components/Process";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import FloatingChatButtons from "@/components/FloatingChatButtons";
 import { useScrollAnimation } from "@/components/useScrollAnimation";
 import { useTheme } from "@/hooks/useTheme";
 
