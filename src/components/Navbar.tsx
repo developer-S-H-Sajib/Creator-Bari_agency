@@ -32,8 +32,8 @@ const Navbar = ({ dark, onToggleTheme }: NavbarProps) => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between px-6">
-        <a href="#" className="font-heading text-2xl font-bold tracking-tight">
-          Creator<span className="text-primary">Bari</span>
+        <a href="#" className="transition-transform duration-300 hover:scale-105">
+          <img src={logo} alt="CreatorBari Studio" className="h-10 md:h-10 w-auto" />
         </a>
 
         {/* Desktop */}
