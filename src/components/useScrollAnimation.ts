@@ -2,6 +2,8 @@ import { useEffect } from "react";
 
 export function useScrollAnimation() {
   useEffect(() => {
+    const selectors = ".section-fade-in, .scroll-reveal, .scroll-reveal-left, .scroll-reveal-right, .scroll-reveal-scale, .stagger-children";
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -10,10 +12,10 @@ export function useScrollAnimation() {
           }
         });
       },
-      { threshold: 0.1, rootMargin: "0px 0px -50px 0px" }
+      { threshold: 0.1, rootMargin: "0px 0px -60px 0px" }
     );
 
-    document.querySelectorAll(".section-fade-in").forEach((el) => {
+    document.querySelectorAll(selectors).forEach((el) => {
       observer.observe(el);
     });
 
