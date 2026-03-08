@@ -15,7 +15,9 @@ const useCountUp = (end: number, duration = 1500, suffix = "", decimals = 0) => 
           const startTime = performance.now();
           const animate = (now: number) => {
             const progress = Math.min((now - startTime) / duration, 1);
-            const eased = 1 - Math.pow(1 - progress, 3);
+            const eased = progress < 0.5
+              ? 4 * progress * progress * progress
+              : 1 - Math.pow(-2 * progress + 2, 3) / 2;
             const current = eased * end;
             setCount(decimals > 0 ? current.toFixed(decimals) : Math.round(current).toString());
             if (progress < 1) requestAnimationFrame(animate);
