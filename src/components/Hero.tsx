@@ -2,8 +2,8 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Play } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
-const useCountUp = (end: number, duration = 2000, suffix = "") => {
-  const [count, setCount] = useState(0);
+const useCountUp = (end: number, duration = 2000, suffix = "", decimals = 0) => {
+  const [count, setCount] = useState("0");
   const ref = useRef<HTMLDivElement>(null);
   const started = useRef(false);
 
@@ -16,7 +16,8 @@ const useCountUp = (end: number, duration = 2000, suffix = "") => {
           const animate = (now: number) => {
             const progress = Math.min((now - startTime) / duration, 1);
             const eased = 1 - Math.pow(1 - progress, 3);
-            setCount(Math.round(eased * end));
+            const current = eased * end;
+            setCount(decimals > 0 ? current.toFixed(decimals) : Math.round(current).toString());
             if (progress < 1) requestAnimationFrame(animate);
           };
           requestAnimationFrame(animate);
@@ -26,13 +27,13 @@ const useCountUp = (end: number, duration = 2000, suffix = "") => {
     );
     if (ref.current) observer.observe(ref.current);
     return () => observer.disconnect();
-  }, [end, duration]);
+  }, [end, duration, decimals]);
 
   return { ref, value: `${count}${suffix}` };
 };
 
-const StatItem = ({ target, suffix, label }: { target: number; suffix: string; label: string }) => {
-  const { ref, value } = useCountUp(target, 2000, suffix);
+const StatItem = ({ target, suffix, label, decimals = 0 }: { target: number; suffix: string; label: string; decimals?: number }) => {
+  const { ref, value } = useCountUp(target, 2000, suffix, decimals);
   return (
     <div ref={ref}>
       <div className="font-heading text-3xl font-bold text-primary">{value}</div>
