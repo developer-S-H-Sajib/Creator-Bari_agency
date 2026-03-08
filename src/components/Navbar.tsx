@@ -33,7 +33,7 @@ const Navbar = ({ dark, onToggleTheme }: NavbarProps) => {
     >
       <div className="container mx-auto flex items-center justify-between px-6">
         <a href="#" className="transition-transform duration-300 hover:scale-105">
-          <img src={logo} alt="CreatorBari Studio" className="h-[60px] md:h-[100px] w-auto dark:brightness-0 dark:invert dark:sepia dark:saturate-[10] dark:hue-rotate-[5deg]" style={{ imageRendering: 'auto' }} />
+          <Logo className="h-[60px] md:h-[100px] w-auto" />
         </a>
 
         {/* Desktop */}
