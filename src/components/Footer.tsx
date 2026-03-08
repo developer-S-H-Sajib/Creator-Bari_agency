@@ -1,4 +1,4 @@
-import logo from "@/assets/CreatorBari.png";
+import Logo from "@/components/Logo";
 
 const Footer = () => {
   return (
