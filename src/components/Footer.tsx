@@ -7,7 +7,6 @@ const Footer = () => {
         <a href="#">
           <img src={logo} alt="CreatorBari Studio" className="h-10 w-auto mb-2 dark:invert dark:brightness-200" />
         </a>
-        </a>
         <p className="text-muted-foreground text-sm mt-3 italic">
           "Where Creativity Meets Technology"
         </p>
