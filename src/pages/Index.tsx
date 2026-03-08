@@ -16,7 +16,7 @@ const Index = () => {
   const { dark, toggle } = useTheme();
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
       <Navbar dark={dark} onToggleTheme={toggle} />
       <Hero />
       <Services />
