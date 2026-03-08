@@ -193,6 +193,23 @@
   }
 }
 
+@media (max-width: 768px) {
+  .scroll-reveal {
+    transform: translateY(25px);
+  }
+  .scroll-reveal-left {
+    transform: translateX(-30px);
+  }
+  .scroll-reveal-right {
+    transform: translateX(30px);
+  }
+  .stagger-children > * {
+    transform: translateY(20px);
+  }
+  .section-fade-in {
+    transform: translateY(25px);
+  }
+}
 /* Hero on-load animation */
 .hero-fade-in {
   opacity: 0;
