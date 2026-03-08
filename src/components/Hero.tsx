@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Play } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
-const useCountUp = (end: number, duration = 2000, suffix = "", decimals = 0) => {
+const useCountUp = (end: number, duration = 1500, suffix = "", decimals = 0) => {
   const [count, setCount] = useState("0");
   const ref = useRef<HTMLDivElement>(null);
   const started = useRef(false);
