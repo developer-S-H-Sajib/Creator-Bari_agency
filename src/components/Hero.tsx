@@ -14,21 +14,21 @@ const Hero = () => (
     </div>
 
     <div className="container mx-auto px-6 text-center relative z-10">
-      <div className="scroll-reveal inline-flex items-center gap-2 glass rounded-full px-4 py-2 mb-8 text-sm text-muted-foreground">
+      <div className="hero-fade-in inline-flex items-center gap-2 glass rounded-full px-4 py-2 mb-8 text-sm text-muted-foreground" style={{ animationDelay: "0.1s" }}>
         <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
         Available for new projects
       </div>
 
-      <h1 className="scroll-reveal font-heading text-5xl sm:text-6xl lg:text-8xl font-bold leading-[1.05] mb-6 max-w-5xl mx-auto">
+      <h1 className="hero-fade-in font-heading text-5xl sm:text-6xl lg:text-8xl font-bold leading-[1.05] mb-6 max-w-5xl mx-auto" style={{ animationDelay: "0.3s" }}>
         Smart Branding Starts With{" "}
         <span className="text-gradient">CreatorBari</span>
       </h1>
 
-      <p className="scroll-reveal text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
+      <p className="hero-fade-in text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed" style={{ animationDelay: "0.5s" }}>
         We design professional thumbnails, posters and promo videos that help creators and businesses stand out.
       </p>
 
-      <div className="scroll-reveal flex flex-col sm:flex-row items-center justify-center gap-4">
+      <div className="hero-fade-in flex flex-col sm:flex-row items-center justify-center gap-4" style={{ animationDelay: "0.7s" }}>
         <Button size="lg" className="font-heading font-semibold text-base px-8 gap-2" asChild>
           <a href="#contact">
             Start Your Project <ArrowRight size={18} />
@@ -42,7 +42,7 @@ const Hero = () => (
       </div>
 
       {/* Stats row */}
-      <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-3xl mx-auto stagger-children">
+      <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-3xl mx-auto hero-fade-in" style={{ animationDelay: "0.9s" }}>
         {[
           { num: "500+", label: "Projects Done" },
           { num: "200+", label: "Happy Clients" },
