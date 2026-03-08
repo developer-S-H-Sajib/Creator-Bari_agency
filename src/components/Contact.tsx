@@ -18,14 +18,14 @@ const Contact = () => {
   return (
     <section id="contact" className="py-24 lg:py-32 bg-secondary/30">
       <div className="container mx-auto px-6">
-        <div className="text-center mb-16 section-fade-in">
+        <div className="text-center mb-16 scroll-reveal">
           <p className="text-primary font-heading font-semibold text-sm uppercase tracking-widest mb-3">Get In Touch</p>
           <h2 className="font-heading text-4xl lg:text-5xl font-bold">Start Your Project</h2>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto section-fade-in">
+        <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
           {/* Form */}
-          <form onSubmit={handleSubmit} className="space-y-5">
+          <form onSubmit={handleSubmit} className="space-y-5 scroll-reveal-left">
             <Input
               placeholder="Your Name"
               value={form.name}
@@ -55,7 +55,7 @@ const Contact = () => {
           </form>
 
           {/* Quick contact */}
-          <div className="flex flex-col justify-center gap-6">
+          <div className="flex flex-col justify-center gap-6 scroll-reveal-right">
             <div className="glass rounded-xl p-8">
               <h3 className="font-heading font-semibold text-xl mb-4">Quick Contact</h3>
               <p className="text-muted-foreground text-sm mb-6">

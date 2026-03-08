@@ -10,12 +10,12 @@ const features = [
 const WhyChooseUs = () => (
   <section className="py-24 lg:py-32 bg-secondary/30">
     <div className="container mx-auto px-6">
-      <div className="text-center mb-16 section-fade-in">
+      <div className="text-center mb-16 scroll-reveal">
         <p className="text-primary font-heading font-semibold text-sm uppercase tracking-widest mb-3">Why Us</p>
         <h2 className="font-heading text-4xl lg:text-5xl font-bold">Why Choose CreatorBari</h2>
       </div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 section-fade-in">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 stagger-children">
         {features.map((f) => (
           <div
             key={f.title}
