@@ -20,7 +20,7 @@ const Logo = ({ className = "" }: LogoProps) => {
         alt="CreatorBari Studio"
         className="h-full w-auto hidden dark:block"
         style={{
-          filter: "invert(1) hue-rotate(340deg) brightness(1.1) saturate(1.5)",
+          filter: "hue-rotate(180deg) saturate(2) brightness(1.05)",
         }}
         draggable={false}
       />
