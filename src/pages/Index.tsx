@@ -26,6 +26,7 @@ const Index = () => {
       <Process />
       <Contact />
       <Footer />
+      <FloatingChatButtons />
     </div>
   );
 };
