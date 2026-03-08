@@ -1,8 +1,10 @@
+import logo from "@/assets/CreatorBari.png";
+
 const Footer = () => (
   <footer className="py-12 border-t border-border">
-    <div className="container mx-auto px-6 text-center">
-      <a href="#" className="font-heading text-2xl font-bold">
-        Creator<span className="text-primary">Bari</span>
+    <div className="container mx-auto px-6 text-center flex flex-col items-center">
+      <a href="#">
+        <img src={logo} alt="CreatorBari Studio" className="h-10 w-auto mb-2" />
       </a>
       <p className="text-muted-foreground text-sm mt-3 italic">
         "Where Creativity Meets Technology"
