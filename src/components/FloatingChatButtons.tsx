@@ -24,9 +24,18 @@ const WhatsAppIcon = () => (
   </svg>
 );
 
+import { useState, useEffect } from "react";
+
 const FloatingChatButtons = () => {
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const timer = setTimeout(() => setVisible(true), 5000);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
+    <div className={`fixed bottom-6 right-6 z-50 flex flex-col gap-3 transition-opacity duration-700 ${visible ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
       <a
         href="https://m.me/61587570915862"
         target="_blank"
