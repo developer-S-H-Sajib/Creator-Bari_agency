@@ -6,19 +6,22 @@ interface LogoProps {
 
 const Logo = ({ className = "" }: LogoProps) => {
   return (
-    <div className={`relative ${className}`}>
-      {/* Light mode: show original logo */}
+    <div className={`relative shrink-0 ${className}`}>
+      {/* Light mode: original logo */}
       <img
         src={logo}
         alt="CreatorBari Studio"
         className="h-full w-auto block dark:hidden"
         draggable={false}
       />
-      {/* Dark mode: invert dark parts to white, orange shifts to golden yellow */}
+      {/* Dark mode: bright white + golden yellow */}
       <img
         src={logo}
         alt="CreatorBari Studio"
-        className="h-full w-auto hidden dark:block dark:invert dark:hue-rotate-[330deg] dark:brightness-110 dark:saturate-150"
+        className="h-full w-auto hidden dark:block"
+        style={{
+          filter: "invert(1) hue-rotate(340deg) brightness(1.1) saturate(1.5)",
+        }}
         draggable={false}
       />
     </div>
