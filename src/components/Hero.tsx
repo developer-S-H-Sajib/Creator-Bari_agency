@@ -14,10 +14,6 @@ const Hero = () => (
     </div>
 
     <div className="container mx-auto px-6 text-center relative z-10">
-      <div className="hero-fade-in inline-flex items-center gap-2 glass rounded-full px-4 py-2 mb-8 text-sm text-muted-foreground" style={{ animationDelay: "0.1s" }}>
-        <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-        Available for new projects
-      </div>
 
       <h1 className="hero-fade-in font-heading text-5xl sm:text-6xl lg:text-8xl font-bold leading-[1.05] mb-6 max-w-5xl mx-auto" style={{ animationDelay: "0.3s" }}>
         Smart Branding Starts With{" "}
