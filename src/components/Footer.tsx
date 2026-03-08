@@ -5,7 +5,7 @@ const Footer = () => {
     <footer className="py-12 border-t border-border">
       <div className="container mx-auto px-6 text-center flex flex-col items-center">
         <a href="#">
-          <Logo className="h-[80px] md:h-[120px] mb-2" />
+          <Logo className="h-[90px] md:h-[140px] mb-2" />
         </a>
         <p className="text-muted-foreground text-sm mt-3 italic">
           "Where Creativity Meets Technology"
