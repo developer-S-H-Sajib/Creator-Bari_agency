@@ -1,5 +1,45 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Play } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+
+const useCountUp = (end: number, duration = 2000, suffix = "") => {
+  const [count, setCount] = useState(0);
+  const ref = useRef<HTMLDivElement>(null);
+  const started = useRef(false);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting && !started.current) {
+          started.current = true;
+          const startTime = performance.now();
+          const animate = (now: number) => {
+            const progress = Math.min((now - startTime) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            setCount(Math.round(eased * end));
+            if (progress < 1) requestAnimationFrame(animate);
+          };
+          requestAnimationFrame(animate);
+        }
+      },
+      { threshold: 0.5 }
+    );
+    if (ref.current) observer.observe(ref.current);
+    return () => observer.disconnect();
+  }, [end, duration]);
+
+  return { ref, value: `${count}${suffix}` };
+};
+
+const StatItem = ({ target, suffix, label }: { target: number; suffix: string; label: string }) => {
+  const { ref, value } = useCountUp(target, 2000, suffix);
+  return (
+    <div ref={ref}>
+      <div className="font-heading text-3xl font-bold text-primary">{value}</div>
+      <div className="text-sm text-muted-foreground mt-1">{label}</div>
+    </div>
+  );
+};
 
 const Hero = () => (
   <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
@@ -39,17 +79,10 @@ const Hero = () => (
 
       {/* Stats row */}
       <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-3xl mx-auto hero-fade-in" style={{ animationDelay: "0.9s" }}>
-        {[
-          { num: "500+", label: "Projects Done" },
-          { num: "200+", label: "Happy Clients" },
-          { num: "4.9★", label: "Avg Rating" },
-          { num: "24h", label: "Fast Delivery" },
-        ].map((s) => (
-          <div key={s.label}>
-            <div className="font-heading text-3xl font-bold text-primary">{s.num}</div>
-            <div className="text-sm text-muted-foreground mt-1">{s.label}</div>
-          </div>
-        ))}
+        <StatItem target={500} suffix="+" label="Projects Done" />
+        <StatItem target={200} suffix="+" label="Happy Clients" />
+        <StatItem target={49} suffix="★" label="Avg Rating" />
+        <StatItem target={24} suffix="h" label="Fast Delivery" />
       </div>
     </div>
   </section>
