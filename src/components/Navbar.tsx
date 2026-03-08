@@ -33,7 +33,7 @@ const Navbar = ({ dark, onToggleTheme }: NavbarProps) => {
     >
       <div className="container mx-auto flex items-center justify-between px-6">
         <a href="#" className="transition-transform duration-300 hover:scale-105">
-          <Logo className="h-[40px] md:h-[60px] w-auto" />
+          <Logo className="h-[50px] md:h-[80px]" />
         </a>
 
         {/* Desktop */}
