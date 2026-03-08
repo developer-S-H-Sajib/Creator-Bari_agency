@@ -1,4 +1,5 @@
 import logo from "@/assets/CreatorBari-2.png";
+import logoDark from "@/assets/CreatorBari-dark.png";
 
 interface LogoProps {
   className?: string;
@@ -7,21 +8,18 @@ interface LogoProps {
 const Logo = ({ className = "" }: LogoProps) => {
   return (
     <div className={`relative shrink-0 ${className}`}>
-      {/* Light mode: original logo */}
+      {/* Light mode logo */}
       <img
         src={logo}
         alt="CreatorBari Studio"
         className="h-full w-auto block dark:hidden"
         draggable={false}
       />
-      {/* Dark mode: bright white + golden yellow */}
+      {/* Dark mode logo */}
       <img
-        src={logo}
+        src={logoDark}
         alt="CreatorBari Studio"
         className="h-full w-auto hidden dark:block"
-        style={{
-          filter: "invert(1) hue-rotate(340deg) brightness(1.3) saturate(2)",
-        }}
         draggable={false}
       />
     </div>
