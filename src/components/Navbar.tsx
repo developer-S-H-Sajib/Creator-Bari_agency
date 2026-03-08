@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X, Sun, Moon } from "lucide-react";
+import logo from "@/assets/CreatorBari.png";
 
 const navLinks = [
   { label: "Services", href: "#services" },
