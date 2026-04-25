@@ -10,6 +10,9 @@ const Footer = () => {
         <p className="text-muted-foreground text-sm mt-3 italic">
           "Where Creativity Meets Technology"
         </p>
+        <p className="text-foreground text-base md:text-lg font-semibold mt-2">
+          We Build Brands That <span className="text-primary">Grow</span>
+        </p>
         <p className="text-xs text-muted-foreground mt-5 tracking-wide">
           Web Development <span className="text-primary">·</span> Video Editing{" "}
           <span className="text-primary">·</span> Digital Marketing{" "}
