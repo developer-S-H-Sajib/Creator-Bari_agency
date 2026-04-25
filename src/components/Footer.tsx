@@ -7,7 +7,7 @@ const TYPING_SPEED = 70;
 const Footer = () => {
   const [typed, setTyped] = useState("");
   const [isTyping, setIsTyping] = useState(false);
-  const slogan Ref = useRef<HTMLParagraphElement>(null);
+  const sloganRef = useRef<HTMLParagraphElement>(null);
 
   useEffect(() => {
     const node = sloganRef.current;
