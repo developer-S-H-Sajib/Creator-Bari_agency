@@ -1,15 +1,17 @@
 import { useState } from "react";
 import { ExternalLink } from "lucide-react";
 
-const categories = ["All", "Thumbnails", "Posters", "Videos"];
+const categories = ["All", "Websites", "Videos", "Marketing", "Graphics"];
 
 const items = [
-  { title: "Gaming Channel Rebrand", category: "Thumbnails", color: "from-red-500/30 to-orange-500/30" },
-  { title: "Tech Review Series", category: "Thumbnails", color: "from-blue-500/30 to-cyan-500/30" },
-  { title: "Fitness Brand Poster", category: "Posters", color: "from-green-500/30 to-emerald-500/30" },
-  { title: "Music Festival Promo", category: "Posters", color: "from-purple-500/30 to-pink-500/30" },
-  { title: "Product Launch Video", category: "Videos", color: "from-primary/30 to-yellow-300/30" },
-  { title: "Course Promo Trailer", category: "Videos", color: "from-indigo-500/30 to-violet-500/30" },
+  { title: "SaaS Landing Page", category: "Websites", color: "from-blue-500/30 to-cyan-500/30" },
+  { title: "eCommerce Store", category: "Websites", color: "from-indigo-500/30 to-violet-500/30" },
+  { title: "Brand Promo Reel", category: "Videos", color: "from-red-500/30 to-orange-500/30" },
+  { title: "YouTube Series Edit", category: "Videos", color: "from-purple-500/30 to-pink-500/30" },
+  { title: "Lead Gen Campaign", category: "Marketing", color: "from-green-500/30 to-emerald-500/30" },
+  { title: "Meta Ads Campaign", category: "Marketing", color: "from-primary/30 to-yellow-300/30" },
+  { title: "Logo & Identity System", category: "Graphics", color: "from-rose-500/30 to-fuchsia-500/30" },
+  { title: "Social Media Kit", category: "Graphics", color: "from-teal-500/30 to-sky-500/30" },
 ];
 
 const Portfolio = () => {
@@ -52,7 +54,7 @@ const Portfolio = () => {
               </div>
               <div className="absolute inset-0 bg-background/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center gap-3">
                 <ExternalLink size={28} className="text-primary" />
-                <h3 className="font-heading font-semibold text-lg">{item.title}</h3>
+                <h3 className="font-heading font-semibold text-lg text-center px-4">{item.title}</h3>
                 <span className="text-sm text-muted-foreground">{item.category}</span>
               </div>
             </div>

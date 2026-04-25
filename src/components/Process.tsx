@@ -1,9 +1,9 @@
-import { Send, PenTool, CheckCircle } from "lucide-react";
+import { MessageSquare, Wrench, Rocket } from "lucide-react";
 
 const steps = [
-  { icon: Send, num: "01", title: "Send Your Idea", desc: "Share your vision, references, and requirements with us." },
-  { icon: PenTool, num: "02", title: "We Design", desc: "Our creative team brings your idea to life with stunning visuals." },
-  { icon: CheckCircle, num: "03", title: "You Get Your Final Work", desc: "Receive polished, ready-to-use files delivered on time." },
+  { icon: MessageSquare, num: "01", title: "Tell Us Your Goal", desc: "Share your brand, audience and what success looks like for your project." },
+  { icon: Wrench, num: "02", title: "We Build & Create", desc: "Our team designs, develops and produces work tailored to your goals." },
+  { icon: Rocket, num: "03", title: "Grow Your Business", desc: "Launch with confidence and scale with ongoing creative and marketing support." },
 ];
 
 const Process = () => (
