@@ -7,9 +7,6 @@ const Footer = () => {
         <a href="#">
           <Logo className="h-[90px] md:h-[140px] mb-2" />
         </a>
-        <p className="text-muted-foreground text-sm mt-3 italic">
-          "Where Creativity Meets Technology"
-        </p>
         <p className="text-foreground text-base md:text-lg font-semibold mt-2">
           We Build Brands That <span className="text-primary">Grow</span>
         </p>
