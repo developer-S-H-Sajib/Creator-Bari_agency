@@ -42,19 +42,19 @@ const Navbar = ({ dark, onToggleTheme }: NavbarProps) => {
             <a
               key={l.href}
               href={l.href}
-              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+              className="nav-link-glow relative text-sm text-muted-foreground transition-all duration-300"
             >
               {l.label}
             </a>
           ))}
           <button
             onClick={onToggleTheme}
-            className="p-2 rounded-full text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
+            className="p-2 rounded-full text-muted-foreground hover:text-foreground hover:bg-muted transition-all duration-300 hover:scale-110 active:scale-90 cursor-pointer"
             aria-label="Toggle theme"
           >
             {dark ? <Sun size={18} /> : <Moon size={18} />}
           </button>
-          <Button size="sm" className="font-heading font-semibold" asChild>
+          <Button size="sm" className="cta-btn-glow font-heading font-semibold cursor-pointer" asChild>
             <a href="#contact">Start Your Project</a>
           </Button>
         </div>
@@ -81,7 +81,7 @@ const Navbar = ({ dark, onToggleTheme }: NavbarProps) => {
             <a
               key={l.href}
               href={l.href}
-              className="text-muted-foreground hover:text-foreground transition-colors"
+              className="nav-link-glow w-fit relative text-muted-foreground transition-all duration-300"
               onClick={() => setMobileOpen(false)}
             >
               {l.label}

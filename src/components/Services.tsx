@@ -1,4 +1,4 @@
-import { Code2, Video, TrendingUp, Palette } from "lucide-react";
+import { Code2, Video, TrendingUp, Palette, BrainCircuit } from "lucide-react";
 
 const services = [
   {
@@ -21,6 +21,11 @@ const services = [
     title: "Graphic Design",
     desc: "Branding, logos, posters and social media designs that make your brand impossible to ignore.",
   },
+  {
+    icon: BrainCircuit,
+    title: "AI Automation",
+    desc: "Smart AI-powered workflows, chatbots and automation systems that save time and scale your operations effortlessly.",
+  },
 ];
 
 const Services = () => (
@@ -31,7 +36,7 @@ const Services = () => (
         <h2 className="font-heading text-4xl lg:text-5xl font-bold">Our Services</h2>
       </div>
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 stagger-children">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6 stagger-children">
         {services.map((s) => (
           <div
             key={s.title}

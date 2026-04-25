@@ -69,7 +69,8 @@ const Footer = () => {
         <p className="text-xs text-muted-foreground mt-5 tracking-wide">
           Web Development <span className="text-primary">·</span> Video Editing{" "}
           <span className="text-primary">·</span> Digital Marketing{" "}
-          <span className="text-primary">·</span> Graphic Design
+          <span className="text-primary">·</span> Graphic Design{" "}
+          <span className="text-primary">·</span> AI Automation
         </p>
         <div className="mt-6 text-xs text-muted-foreground">
           © {new Date().getFullYear()} CreatorBari. All rights reserved.

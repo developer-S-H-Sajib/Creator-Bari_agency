@@ -1,17 +1,59 @@
 import { useState } from "react";
 import { ExternalLink } from "lucide-react";
 
-const categories = ["All", "Websites", "Videos", "Marketing", "Graphics"];
+const categories = ["All", "Websites", "Videos", "Marketing", "Graphics", "AI"];
 
 const items = [
-  { title: "SaaS Landing Page", category: "Websites", color: "from-blue-500/30 to-cyan-500/30" },
-  { title: "eCommerce Store", category: "Websites", color: "from-indigo-500/30 to-violet-500/30" },
-  { title: "Brand Promo Reel", category: "Videos", color: "from-red-500/30 to-orange-500/30" },
-  { title: "YouTube Series Edit", category: "Videos", color: "from-purple-500/30 to-pink-500/30" },
-  { title: "Lead Gen Campaign", category: "Marketing", color: "from-green-500/30 to-emerald-500/30" },
-  { title: "Meta Ads Campaign", category: "Marketing", color: "from-primary/30 to-yellow-300/30" },
-  { title: "Logo & Identity System", category: "Graphics", color: "from-rose-500/30 to-fuchsia-500/30" },
-  { title: "Social Media Kit", category: "Graphics", color: "from-teal-500/30 to-sky-500/30" },
+  {
+    title: "SaaS Landing Page",
+    category: "Websites",
+    image: "/portfolio-web-design.png",
+  },
+  {
+    title: "eCommerce Store",
+    category: "Websites",
+    image: "/portfolio-ecommerce.png",
+  },
+  {
+    title: "Brand Promo Reel",
+    category: "Videos",
+    image: "/portfolio-video-editing.png",
+  },
+  {
+    title: "YouTube Series Edit",
+    category: "Videos",
+    image: "/portfolio-video-editing.png",
+  },
+  {
+    title: "Lead Gen Campaign",
+    category: "Marketing",
+    image: "/portfolio-digital-marketing.png",
+  },
+  {
+    title: "Meta Ads Campaign",
+    category: "Marketing",
+    image: "/portfolio-digital-marketing.png",
+  },
+  {
+    title: "Logo & Identity System",
+    category: "Graphics",
+    image: "/portfolio-graphic-design.png",
+  },
+  {
+    title: "Social Media Kit",
+    category: "Graphics",
+    image: "/portfolio-graphic-design.png",
+  },
+  {
+    title: "AI Workflow Engine",
+    category: "AI",
+    image: "/portfolio-ai-automation.png",
+  },
+  {
+    title: "Smart Chatbot System",
+    category: "AI",
+    image: "/portfolio-ai-automation.png",
+  },
 ];
 
 const Portfolio = () => {
@@ -43,17 +85,32 @@ const Portfolio = () => {
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 stagger-children">
-          {filtered.map((item) => (
+          {filtered.map((item, index) => (
             <div
-              key={item.title}
+              key={`${item.title}-${index}`}
               className="group relative aspect-[4/3] rounded-xl overflow-hidden glass cursor-pointer scroll-reveal-scale"
             >
-              <div className={`absolute inset-0 bg-gradient-to-br ${item.color}`} />
-              <div className="absolute inset-0 flex items-center justify-center">
-                <span className="font-heading text-xl font-semibold text-foreground/70">{item.category}</span>
+              {/* Real image background */}
+              <img
+                src={item.image}
+                alt={item.title}
+                className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                loading="lazy"
+              />
+              {/* Subtle overlay for text legibility */}
+              <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-background/20 to-transparent" />
+
+              {/* Bottom label */}
+              <div className="absolute bottom-0 left-0 right-0 p-5">
+                <span className="text-xs text-primary font-heading font-semibold uppercase tracking-wider">{item.category}</span>
+                <h3 className="font-heading font-semibold text-lg text-foreground mt-1">{item.title}</h3>
               </div>
-              <div className="absolute inset-0 bg-background/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center gap-3">
-                <ExternalLink size={28} className="text-primary" />
+
+              {/* Hover overlay */}
+              <div className="absolute inset-0 bg-background/85 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col items-center justify-center gap-3 backdrop-blur-sm">
+                <div className="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                  <ExternalLink size={24} className="text-primary" />
+                </div>
                 <h3 className="font-heading font-semibold text-lg text-center px-4">{item.title}</h3>
                 <span className="text-sm text-muted-foreground">{item.category}</span>
               </div>
