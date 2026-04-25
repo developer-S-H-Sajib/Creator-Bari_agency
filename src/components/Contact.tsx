@@ -37,7 +37,7 @@ const Contact = () => {
             className="bg-card border-border h-12"
           />
           <Textarea
-            placeholder="Tell us about your project..."
+            placeholder="Project details — what do you need?"
             value={form.message}
             onChange={(e) => setForm({ ...form, message: e.target.value })}
             required
@@ -45,7 +45,7 @@ const Contact = () => {
             className="bg-card border-border"
           />
           <Button type="submit" size="lg" className="w-full font-heading font-semibold gap-2">
-            Send Message <Send size={18} />
+            Start Project Now <Send size={18} />
           </Button>
         </form>
       </div>

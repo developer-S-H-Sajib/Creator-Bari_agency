@@ -1,25 +1,25 @@
-import { Image, Palette, Video, Film } from "lucide-react";
+import { Code2, Video, TrendingUp, Palette } from "lucide-react";
 
 const services = [
   {
-    icon: Image,
-    title: "Thumbnail Design",
-    desc: "Eye-catching YouTube thumbnails that boost click-through rates and make your videos impossible to ignore.",
-  },
-  {
-    icon: Palette,
-    title: "Poster Design",
-    desc: "Stunning social media posters and graphics that communicate your brand's message with visual impact.",
+    icon: Code2,
+    title: "Web Development",
+    desc: "Business websites, landing pages, and eCommerce stores built to convert visitors into customers.",
   },
   {
     icon: Video,
-    title: "Promo Video Creation",
-    desc: "Engaging promotional videos that capture attention and convert viewers into customers.",
+    title: "Video Editing",
+    desc: "Reels, promo videos, YouTube edits and ads with cinematic polish that captivate your audience.",
   },
   {
-    icon: Film,
-    title: "Video Editing",
-    desc: "Professional video editing with transitions, effects, and color grading that elevate your content.",
+    icon: TrendingUp,
+    title: "Digital Marketing",
+    desc: "Facebook ads, social media growth and lead generation campaigns that drive measurable ROI.",
+  },
+  {
+    icon: Palette,
+    title: "Graphic Design",
+    desc: "Branding, logos, posters and social media designs that make your brand impossible to ignore.",
   },
 ];
 
@@ -35,13 +35,18 @@ const Services = () => (
         {services.map((s) => (
           <div
             key={s.title}
-            className="group glass rounded-xl p-8 hover:border-primary/40 transition-all duration-300 hover:-translate-y-2"
+            className="group relative glass rounded-xl p-8 hover:border-primary/40 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/10 overflow-hidden"
           >
-            <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
-              <s.icon size={24} className="text-primary" />
+            {/* Subtle gradient on hover */}
+            <div className="absolute inset-0 bg-gradient-to-br from-primary/0 via-primary/0 to-primary/0 group-hover:from-primary/5 group-hover:to-yellow-300/5 transition-all duration-500 pointer-events-none" />
+
+            <div className="relative">
+              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 group-hover:scale-110 transition-all duration-300">
+                <s.icon size={24} className="text-primary" />
+              </div>
+              <h3 className="font-heading text-lg font-semibold mb-3">{s.title}</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">{s.desc}</p>
             </div>
-            <h3 className="font-heading text-lg font-semibold mb-3">{s.title}</h3>
-            <p className="text-sm text-muted-foreground leading-relaxed">{s.desc}</p>
           </div>
         ))}
       </div>
